@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamma Mia Ristorante - Koleksi Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+
+            <img src="./img/logo-kiri.png" 
+            alt="Logo Kiri" 
+            class="logo logo-kiri">
+
+            <div class="header-text">
+                <h1>Mamma Mia Ristorante</h1>
+                <p>Seni Kuliner Italia yang Sesungguhnya</p>
+            </div>
+
+            <div class="logo-kanan-box">
+            <img src="./img/logo-kanan.png" alt="Logo Kanan" class="logo">
+
+            <p class="logo-text">
+                Khas Italia!
+            </p>
+            </div>
+
+        </div>
+    </header>
+    <nav>
+        <a href="Beranda.html">Beranda</a>
+        <a href="Menu.html">Menu</a>
+        <a href="Hadiah.html">Hadiah</a>
+        <a href="Tentang kami.html">Tentang Kami</a>
+        <a href="Pemesanan.html">Pemesanan</a>
+    </nav>
+<section class="judul-halaman">
+    <h2>Menu Pilihan Kami</h2>
+    <p>Nikmati hidangan autentik Italia dengan bahan berkualitas terbaik</p>
+</section>
+    <main class="container">
+      <div class="grid-3">
+
+    <!-- Menu 1 -->
+    <div class="card">
+        <img src="https://www.tastingtable.com/img/gallery/simple-spaghetti-carbonara-recipe/l-intro-1670253292.jpg" alt="Pasta">
+        <h3>Spaghetti Carbonara Klasik</h3>
+        <p>Pasta al dente yang disajikan dengan saus kremes telur tradisional, keju Pecorino asli, dan potongan daging panggang yang renyah. Tanpa krim, murni resep asli Roma.</p>
+        <p class="harga">Rp 85.000</p>
+        <button class="btn-order"
+onclick="pilihMenu(
+'Spaghetti Carbonara Klasik',
+'https://www.tastingtable.com/img/gallery/simple-spaghetti-carbonara-recipe/l-intro-1670253292.jpg',
+'Pasta al dente yang disajikan dengan saus kremes telur tradisional, keju Pecorino asli, dan potongan daging panggang yang renyah. Tanpa krim, murni resep asli Roma.',
+85000
+)">
+Pesan
+</button>
+    </div>
+
+    <!-- Menu 2 -->
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2f38jmDq8OZhG72KpH345LC9teABsdTXrqg&s" alt="Pizza">
+        <h3>Pizza Pepperoni Spesial </h3>
+        <p>Pizza tipis renyah khas Italia yang dipanggang dalam tungku kayu, dengan saus tomat segar, keju mozzarella yang meleleh, dan taburan daging salami pepperoni premium.</p>
+        <p class="harga">Rp 95.000</p>
+        <button class="btn-order"
+onclick="pilihMenu(
+'Pizza Pepperoni Spesial',
+'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2f38jmDq8OZhG72KpH345LC9teABsdTXrqg&s',
+'Pizza tipis renyah khas Italia yang dipanggang dalam tungku kayu, dengan saus tomat segar, keju mozzarella yang meleleh, dan taburan daging salami pepperoni premium.',
+95000
+)">
+Pesan
+</button>
+    </div>
+
+    <!-- Menu 3 -->
+    <div class="card">
+        <img src="https://cheffrecipes.com/wp-content/uploads/2024/09/Chicken-Mushroom-Risotto-Recipe.jpg" alt="Risotto">
+        <h3>Risotto ai Funghi</h3>
+        <p>Nasi Italia yang dimasak perlahan hingga teksturnya lembut, halus, dan kental, dipadukan dengan berbagai jenis jamur hutan pilihan, minyak truffle, dan taburan keju Parmesan.</p>
+        <p class="harga">Rp 110.000</p>
+        <button class="btn-order"
+onclick="pilihMenu(
+'Risotto ai Funghi',
+'https://cheffrecipes.com/wp-content/uploads/2024/09/Chicken-Mushroom-Risotto-Recipe.jpg',
+'Nasi Italia yang dimasak perlahan hingga teksturnya lembut, halus, dan kental, dipadukan dengan berbagai jenis jamur hutan pilihan, minyak truffle, dan taburan keju Parmesan.',
+110000
+)">
+Pesan
+</button>
+        </div>
+
+    <!-- Menu 4 -->
+    <div class="card">
+        <img src="https://www.sipandfeast.com/wp-content/uploads/2025/05/chicken-cacciatore-recipe-snippet.jpg" alt="Lasagna">
+        <h3>Pollo alla Cacciatora</h3>
+        <p>Hidangan ayam tradisional ala "pemburu" yang dimasak perlahan dalam saus tomat kental dengan campuran buah zaitun, paprika, dan bumbu rempah Italia yang harum. Disajikan dengan roti panggang hangat.</p>
+        <p class="harga">Rp 125.000</p>
+       <button class="btn-order"
+onclick="pilihMenu(
+'Pollo alla Cacciatora',
+'https://www.sipandfeast.com/wp-content/uploads/2025/05/chicken-cacciatore-recipe-snippet.jpg',
+'Hidangan ayam tradisional ala pemburu yang dimasak perlahan dalam saus tomat kental dengan campuran buah zaitun, paprika, dan bumbu rempah Italia yang harum. Disajikan dengan roti panggang hangat.',
+125000
+)">
+Pesan
+</button>
+    </div>
+
+    <!-- Menu 5 -->
+    <div class="card">
+        <img src="https://eatingarounditaly.com/wp-content/uploads/2023/08/1-bruschetta-on-plate.jpg" alt="Spaghetti">
+        <h3>Bruschetta al Pomodoro</h3>
+        <p>Roti panggang artisan yang diolesi bawang putih, diberikan topping potongan tomat segar yang direndam dalam extra virgin olive oil, daun kemangi organik, dan sentuhan balsamic glaze.</p>
+        <p class="harga">Rp 55.000</p>
+       <button class="btn-order"
+onclick="pilihMenu('Bruschetta al Pomodoro','https://eatingarounditaly.com/wp-content/uploads/2023/08/1-bruschetta-on-plate.jpg','Roti panggang artisan yang diolesi bawang putih, diberikan topping potongan tomat segar yang direndam dalam extra virgin olive oil, daun kemangi organik, dan sentuhan balsamic glaze.',55000)">
+Pesan
+</button>
+    </div>
+
+    <!-- Menu 6 -->
+    <div class="card">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLiiiMkWOse4ooAvcJsqRxbitGiiDqMUYegRTdnFQGX45VMsDQqrB8jxkvvQoK53IfL8I0yraiQSJg28oVJ8vGs1ik9kRuhHG6BaQ3lm_dqkwicpMYEI3cMIP5woTVfDVMB90DPMREPQbUKAZqeNPQONVZIOp1hE2a7dfJHdB1d4-z3tBaG3_nEMjFAe0/w1200-h630-p-k-no-nu/Cattura.JPG" alt="Tiramisu">
+        <h3>Tiramisu della Casa</h3>
+        <p>Kue penutup legendaris yang memadukan lapisan biskuit ladyfinger yang direndam espresso kuat, krim keju Mascarpone yang lembut, dan taburan cokelat bubuk premium di atasnya.</p>
+        <p class="harga">Rp 65.000</p>
+        <button class="btn-order"
+        onclick="pilihMenu(
+        'Tiramisu della Casa',
+        'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLiiiMkWOse4ooAvcJsqRxbitGiiDqMUYegRTdnFQGX45VMsDQqrB8jxkvvQoK53IfL8I0yraiQSJg28o',
+        'Kue penutup legendaris yang memadukan lapisan biskuit ladyfinger yang direndam espresso kuat, krim keju Mascarpone yang lembut, dan taburan cokelat bubuk premium di atasnya.',
+        65000
+        )">
+        Pesan
+        </button>
+    </div>
+
+</div>
+    </main>
+    <footer>
+
+    <div class="footer-row">
+        <h4>Hubungi Kami :</h4>
+
+        <p>📞 +62 0895-2522-33366</p>
+        <p>
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+             class="social-icon">
+             @mamma_mia_ristorante
+        </p>
+
+        <p>
+            <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png"
+             class="social-icon">
+
+        @mammamiaristorante.idn
+        </p>
+    </div>
+
+    <div class="footer-row">
+        <h4>Kunjungi Kami :</h4>
+
+        <p>
+            📍 Jl. Bukit Napoli No. 17,
+            Kawasan Atas, Semarang
+        </p>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Mamma Mia Ristorante • Seni Kuliner Italia yang Sesungguhnya
+    </div>
+
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>  

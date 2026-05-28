@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamma Mia Ristorante - Program Hadiah</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+
+            <img src="./img/logo-kiri.png" 
+            alt="Logo Kiri" 
+            class="logo logo-kiri">
+
+            <div class="header-text">
+                <h1>Mamma Mia Ristorante</h1>
+                <p>Seni Kuliner Italia yang Sesungguhnya</p>
+            </div>
+
+            <div class="logo-kanan-box">
+            <img src="./img/logo-kanan.png" alt="Logo Kanan" class="logo">
+
+            <p class="logo-text">
+                Khas Italia!
+            </p>
+            </div>
+
+        </div>
+    </header>
+    <nav>
+        <a href="Beranda.html">Beranda</a>
+        <a href="Menu.html">Menu</a>
+        <a href="Hadiah.html">Hadiah</a>
+        <a href="Tentang kami.html">Tentang Kami</a>
+        <a href="Pemesanan.html">Pemesanan</a>
+    </nav>
+    <main class="container">
+        <section class="intro-section">
+            <h2>Hadiah Mamma Mia Ristorante</h2>
+            <p class="hadiah-text">
+                Tukarkan poinmu dengan makanan gratis, voucer diskon, dan hadiah spesial lainnya. Dengan syarat harus membeli minimal satu porsi makanan yang ada di Mamma Mia Ristorante.
+            </p>
+        </section>
+        <section class="reward-info">
+
+    <div class="point-box">
+        <h3>Poin Anda</h3>
+        <p class="user-point" id="userPoint">⭐ 0 Poin</p>
+    </div>
+
+    <p class="point-rule">
+        Setiap pembelian <strong>Rp10.000</strong>
+        mendapatkan <strong>1 poin hadiah</strong>.
+    </p>
+
+</section>
+<div class="grid-3">
+
+    <!-- Hadiah 1 -->
+    <div class="card">
+        <img src="https://images.immediate.co.uk/production/volatile/sites/30/2020/08/arancini_balls-db2b1df.jpg?quality=90&resize=440,400" alt="Arancini">
+
+        <h3>Gratis Arancini Balls</h3>
+
+        <p>
+            Bola nasi khas Italia dengan isian keju mozzarella dan saus marinara.
+        </p>
+
+        <p class="reward-point">
+            ⭐ 180 Poin
+        </p>
+
+      <button
+class="btn-tukar"
+onclick="claimReward('arancini')">
+
+Tukar
+
+</button>
+    </div>
+
+    <!-- Hadiah 2 -->
+    <div class="card">
+        <img src="https://senseandedibility.com/wp-content/uploads/2020/05/Watermelon-Italian-Soda-Preview.jpg" alt="Soda">
+
+        <h3>Gratis Italian Soda</h3>
+
+        <p>
+            Minuman soda segar dengan pilihan rasa buah strawberry.
+        </p>
+
+        <p class="reward-point">
+            ⭐ 90 Poin
+        </p>
+      <button
+class="btn-tukar"
+onclick="claimReward('soda')">
+
+Tukar
+
+</button>
+       
+    </div>
+
+    <!-- Hadiah 3 -->
+    <div class="card">
+        <img src="https://img.freepik.com/vektor-premium/stiker-diskon-penawaran-20-persen-label-diskon-label-penjualan_1194497-786.jpg" alt="Diskon">
+
+        <h3>Voucer Diskon</h3>
+
+        <p>
+           Nikmati potongan harga 20% untuk seluruh menu makanan.
+        </p>
+
+       <p class="reward-point">
+            ⭐ 250 Poin
+        </p>
+       <button
+class="btn-tukar"
+onclick="claimReward('diskon')">
+
+Tukar
+
+</button>
+    </div>
+
+</div>
+    </main>
+   <footer>
+
+    <div class="footer-row">
+        <h4>Hubungi Kami :</h4>
+
+        <p>📞 +62 0895-2522-33366</p>
+        <p>
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+             class="social-icon">
+             @mamma_mia_ristorante
+        </p>
+
+        <p>
+            <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png"
+             class="social-icon">
+
+        @mammamiaristorante.idn
+        </p>
+    </div>
+
+    <div class="footer-row">
+        <h4>Kunjungi Kami :</h4>
+
+        <p>
+            📍 Jl. Bukit Napoli No. 17,
+            Kawasan Atas, Semarang
+        </p>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Mamma Mia Ristorante • Seni Kuliner Italia yang Sesungguhnya
+    </div>
+
+</footer> 
+
+<script src="js/script.js"></script>
+<div id="successPopup" class="popup">
+
+    <div class="popup-content">
+
+        <h2>
+            🎉 Informasi
+        </h2>
+
+        <p id="popupText"></p>
+
+        <button
+        class="popup-btn"
+        onclick="closePopup()">
+
+        Tutup
+
+        </button>
+
+    </div>
+
+</div>
+</body>
+</html>
